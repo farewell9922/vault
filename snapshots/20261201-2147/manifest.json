@@ -1,0 +1,11 @@
+{
+ "time": "20261201-2147",
+ "dev_head": "489a79b72e433be7cd7251253c9e3f043989fb56",
+ "dev_bundle": "incremental-since-6892207ce090",
+ "files": [
+  "config.tar.gz.age",
+  "dev-git.bundle.age",
+  "ledgers.tar.gz.age"
+ ],
+ "tag": null
+}
